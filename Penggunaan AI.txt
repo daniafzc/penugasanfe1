@@ -1,0 +1,5 @@
+Penggunaan AI pada penugasan FronEnd OmahTI
+
+1. Penggunaan AI dilakukan pada bagian styling,  untuk mengubah satuan px menjadi rem di file CSS agar seluruh elemen memiliki skala yang konsisten. AI membantu mengidentifikasi elemen yang masih menggunakan px dan menghitung konversinya secara otomatis dengan lebih cepat dan efisien tanpa harus melakukan perhitungan manual satu per satu.
+
+2. AI juga digunakan pada bagian pembuatan slider di section #testimonial, terutama untuk membantu menyusun struktur HTML serta memperbaiki bug yang muncul selama proses. Tujuannya adalah mempercepat pengembangan fitur slider yang memastikan slider berfungsi dengan baik di berbagai ukuran layar, dan menghasilkan kode yang lebih rapi serta mudah di-maintain.
